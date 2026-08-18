@@ -1,0 +1,1 @@
+.logMessage,.logSource,.logTime{display:inline}.logSource,.logTime{padding-right:10px}.logEntry{display:block;width:100%;border-bottom:1px solid #aaa}#consoleArea{border:1px solid #aaa;padding:4px;font-family:Lucida Console,monospace;height:100%;bottom:64px;overflow:auto}
